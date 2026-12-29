@@ -1,0 +1,4 @@
+openai
+ddgs
+python-dotenv
+streamlit
